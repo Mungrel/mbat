@@ -1,4 +1,4 @@
-module scratch
+module github.com/Mungrel/mbat
 
 go 1.26.1
 
